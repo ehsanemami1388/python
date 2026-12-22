@@ -1,0 +1,1598 @@
+{
+    "root_folder": "\u0686\u0627\u067e\u06cc",
+    "total_files": 226,
+    "extensions": {
+        ".docx": 8,
+        ".jpg": 185,
+        ".psd": 6,
+        ".png": 4,
+        ".pdf": 19,
+        ".vsdx": 2,
+        ".mp4": 1,
+        ".pptx": 1
+    },
+    "files": [
+        {
+            "name": "%D8%AC%D8%B2%D9%88%D9%87_%D8%A8%D8%A7%D8%B2%D9%86%D9%88%DB%8C%D8%B3%DB%8C_%D8%B4%D8%AF%D9%87_%D9%BE%D9%88%D8%AF%D9%85%D8%A7%D9%86_%D8%A7%D9%88%D9%84_%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86.docx",
+            "path": "%D8%AC%D8%B2%D9%88%D9%87_%D8%A8%D8%A7%D8%B2%D9%86%D9%88%DB%8C%D8%B3%DB%8C_%D8%B4%D8%AF%D9%87_%D9%BE%D9%88%D8%AF%D9%85%D8%A7%D9%86_%D8%A7%D9%88%D9%84_%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86.docx",
+            "extension": ".docx",
+            "size": 55491,
+            "modified": 1794426485.8039863
+        },
+        {
+            "name": "01.jpg",
+            "path": "01.jpg",
+            "extension": ".jpg",
+            "size": 30474,
+            "modified": 1779469237.5621216
+        },
+        {
+            "name": "02.jpg",
+            "path": "02.jpg",
+            "extension": ".jpg",
+            "size": 27746,
+            "modified": 1779469253.0978115
+        },
+        {
+            "name": "03.jpg",
+            "path": "03.jpg",
+            "extension": ".jpg",
+            "size": 40051,
+            "modified": 1779469285.335001
+        },
+        {
+            "name": "04.jpg",
+            "path": "04.jpg",
+            "extension": ".jpg",
+            "size": 43014,
+            "modified": 1779469314.023302
+        },
+        {
+            "name": "05.jpg",
+            "path": "05.jpg",
+            "extension": ".jpg",
+            "size": 22730,
+            "modified": 1779469382.6026502
+        },
+        {
+            "name": "06.jpg",
+            "path": "06.jpg",
+            "extension": ".jpg",
+            "size": 67089,
+            "modified": 1779468777.4278276
+        },
+        {
+            "name": "07.jpg",
+            "path": "07.jpg",
+            "extension": ".jpg",
+            "size": 59805,
+            "modified": 1779468788.6880205
+        },
+        {
+            "name": "09-min-2.jpg",
+            "path": "09-min-2.jpg",
+            "extension": ".jpg",
+            "size": 16604,
+            "modified": 1777987625.669226
+        },
+        {
+            "name": "1.jpg",
+            "path": "1.jpg",
+            "extension": ".jpg",
+            "size": 41921,
+            "modified": 1779469244.1425788
+        },
+        {
+            "name": "2.jpg",
+            "path": "2.jpg",
+            "extension": ".jpg",
+            "size": 27794,
+            "modified": 1779469267.1270716
+        },
+        {
+            "name": "3.jpg",
+            "path": "3.jpg",
+            "extension": ".jpg",
+            "size": 46794,
+            "modified": 1779469295.131591
+        },
+        {
+            "name": "313007_341.jpg",
+            "path": "313007_341.jpg",
+            "extension": ".jpg",
+            "size": 61903,
+            "modified": 1792688789.249303
+        },
+        {
+            "name": "4.jpg",
+            "path": "4.jpg",
+            "extension": ".jpg",
+            "size": 47227,
+            "modified": 1779469307.255408
+        },
+        {
+            "name": "49.psd",
+            "path": "49.psd",
+            "extension": ".psd",
+            "size": 6683159,
+            "modified": 1795369109.5555174
+        },
+        {
+            "name": "5.jpg",
+            "path": "5.jpg",
+            "extension": ".jpg",
+            "size": 32374,
+            "modified": 1779469373.6249814
+        },
+        {
+            "name": "6.jpg",
+            "path": "6.jpg",
+            "extension": ".jpg",
+            "size": 60269,
+            "modified": 1778593660.2853413
+        },
+        {
+            "name": "beb13dee-b15f-4cac-9822-ca2c1a92af02.png",
+            "path": "beb13dee-b15f-4cac-9822-ca2c1a92af02.png",
+            "extension": ".png",
+            "size": 2061312,
+            "modified": 1793115422.929351
+        },
+        {
+            "name": "C110225.pdf",
+            "path": "C110225.pdf",
+            "extension": ".pdf",
+            "size": 35647151,
+            "modified": 1793976559.9154446
+        },
+        {
+            "name": "Digital Marketing Profile Banner.png",
+            "path": "Digital Marketing Profile Banner.png",
+            "extension": ".png",
+            "size": 1738470,
+            "modified": 1792061064.9427643
+        },
+        {
+            "name": "download.jpg",
+            "path": "download.jpg",
+            "extension": ".jpg",
+            "size": 2017,
+            "modified": 1792430042.8532608
+        },
+        {
+            "name": "download.png",
+            "path": "download.png",
+            "extension": ".png",
+            "size": 4916,
+            "modified": 1792429989.7409554
+        },
+        {
+            "name": "Drawing1.vsdx",
+            "path": "Drawing1.vsdx",
+            "extension": ".vsdx",
+            "size": 37300,
+            "modified": 1778653561.9550364
+        },
+        {
+            "name": "Drawing9.vsdx",
+            "path": "Drawing9.vsdx",
+            "extension": ".vsdx",
+            "size": 140568,
+            "modified": 1778656649.8944702
+        },
+        {
+            "name": "Glossy SlidePlus Presentation Badge.png",
+            "path": "Glossy SlidePlus Presentation Badge.png",
+            "extension": ".png",
+            "size": 1473604,
+            "modified": 1792063627.4164903
+        },
+        {
+            "name": "images.jpg",
+            "path": "images.jpg",
+            "extension": ".jpg",
+            "size": 51387,
+            "modified": 1792515528.8083565
+        },
+        {
+            "name": "photo_1_2026-05-02_09-48-19.jpg",
+            "path": "photo_1_2026-05-02_09-48-19.jpg",
+            "extension": ".jpg",
+            "size": 123664,
+            "modified": 1777702699.5188353
+        },
+        {
+            "name": "photo_2026-04-15_13-11-02.jpg",
+            "path": "photo_2026-04-15_13-11-02.jpg",
+            "extension": ".jpg",
+            "size": 54561,
+            "modified": 1776246661.4881964
+        },
+        {
+            "name": "photo_2026-04-15_13-11-08.jpg",
+            "path": "photo_2026-04-15_13-11-08.jpg",
+            "extension": ".jpg",
+            "size": 29484,
+            "modified": 1776246668.091999
+        },
+        {
+            "name": "photo_2026-04-23_16-28-31.jpg",
+            "path": "photo_2026-04-23_16-28-31.jpg",
+            "extension": ".jpg",
+            "size": 97269,
+            "modified": 1776949192.2873802
+        },
+        {
+            "name": "photo_2026-04-23_16-29-15.jpg",
+            "path": "photo_2026-04-23_16-29-15.jpg",
+            "extension": ".jpg",
+            "size": 53871,
+            "modified": 1776949183.9585323
+        },
+        {
+            "name": "photo_2026-04-23_16-29-59.jpg",
+            "path": "photo_2026-04-23_16-29-59.jpg",
+            "extension": ".jpg",
+            "size": 101812,
+            "modified": 1776949201.5667121
+        },
+        {
+            "name": "photo_2026-04-23_16-30-07.jpg",
+            "path": "photo_2026-04-23_16-30-07.jpg",
+            "extension": ".jpg",
+            "size": 108080,
+            "modified": 1776949209.6261654
+        },
+        {
+            "name": "photo_2026-04-23_16-30-13.jpg",
+            "path": "photo_2026-04-23_16-30-13.jpg",
+            "extension": ".jpg",
+            "size": 71530,
+            "modified": 1776949214.8572683
+        },
+        {
+            "name": "photo_2026-04-23_16-30-17.jpg",
+            "path": "photo_2026-04-23_16-30-17.jpg",
+            "extension": ".jpg",
+            "size": 97926,
+            "modified": 1776949219.0522969
+        },
+        {
+            "name": "photo_2026-04-23_16-30-22.jpg",
+            "path": "photo_2026-04-23_16-30-22.jpg",
+            "extension": ".jpg",
+            "size": 95617,
+            "modified": 1776949223.986593
+        },
+        {
+            "name": "photo_2026-04-23_16-30-27.jpg",
+            "path": "photo_2026-04-23_16-30-27.jpg",
+            "extension": ".jpg",
+            "size": 100906,
+            "modified": 1776949229.337718
+        },
+        {
+            "name": "photo_2026-04-23_16-34-13.jpg",
+            "path": "photo_2026-04-23_16-34-13.jpg",
+            "extension": ".jpg",
+            "size": 31363,
+            "modified": 1776949455.8459485
+        },
+        {
+            "name": "photo_2026-04-26_08-48-38.jpg",
+            "path": "photo_2026-04-26_08-48-38.jpg",
+            "extension": ".jpg",
+            "size": 76974,
+            "modified": 1777180732.8644352
+        },
+        {
+            "name": "photo_2026-05-02_09-37-56.jpg",
+            "path": "photo_2026-05-02_09-37-56.jpg",
+            "extension": ".jpg",
+            "size": 61638,
+            "modified": 1777702110.1099098
+        },
+        {
+            "name": "photo_2026-05-02_09-38-34.jpg",
+            "path": "photo_2026-05-02_09-38-34.jpg",
+            "extension": ".jpg",
+            "size": 68850,
+            "modified": 1777702118.8016706
+        },
+        {
+            "name": "photo_2026-05-03_14-06-27.jpg",
+            "path": "photo_2026-05-03_14-06-27.jpg",
+            "extension": ".jpg",
+            "size": 57708,
+            "modified": 1777804594.695137
+        },
+        {
+            "name": "photo_2026-05-05_11-34-18.jpg",
+            "path": "photo_2026-05-05_11-34-18.jpg",
+            "extension": ".jpg",
+            "size": 264509,
+            "modified": 1777968359.9976861
+        },
+        {
+            "name": "photo_2026-05-05_11-34-28.jpg",
+            "path": "photo_2026-05-05_11-34-28.jpg",
+            "extension": ".jpg",
+            "size": 229252,
+            "modified": 1777968348.404229
+        },
+        {
+            "name": "photo_2026-05-05_11-34-40.jpg",
+            "path": "photo_2026-05-05_11-34-40.jpg",
+            "extension": ".jpg",
+            "size": 128988,
+            "modified": 1777968282.7712412
+        },
+        {
+            "name": "photo_2026-05-05_14-03-34.jpg",
+            "path": "photo_2026-05-05_14-03-34.jpg",
+            "extension": ".jpg",
+            "size": 58444,
+            "modified": 1777977220.7422736
+        },
+        {
+            "name": "photo_2026-05-05_14-03-43.jpg",
+            "path": "photo_2026-05-05_14-03-43.jpg",
+            "extension": ".jpg",
+            "size": 21941,
+            "modified": 1777977227.318443
+        },
+        {
+            "name": "photo_2026-05-05_14-03-52.jpg",
+            "path": "photo_2026-05-05_14-03-52.jpg",
+            "extension": ".jpg",
+            "size": 44266,
+            "modified": 1777977235.0432007
+        },
+        {
+            "name": "photo_2026-05-05_14-04-01.jpg",
+            "path": "photo_2026-05-05_14-04-01.jpg",
+            "extension": ".jpg",
+            "size": 58486,
+            "modified": 1777977244.2822466
+        },
+        {
+            "name": "photo_2026-05-05_16-50-19.jpg",
+            "path": "photo_2026-05-05_16-50-19.jpg",
+            "extension": ".jpg",
+            "size": 72106,
+            "modified": 1777987227.5011399
+        },
+        {
+            "name": "photo_2026-05-05_16-56-35.jpg",
+            "path": "photo_2026-05-05_16-56-35.jpg",
+            "extension": ".jpg",
+            "size": 37604,
+            "modified": 1777987601.7373283
+        },
+        {
+            "name": "photo_2026-05-05_16-56-46.jpg",
+            "path": "photo_2026-05-05_16-56-46.jpg",
+            "extension": ".jpg",
+            "size": 36876,
+            "modified": 1777987609.5678177
+        },
+        {
+            "name": "photo_2026-05-06_14-02-57.jpg",
+            "path": "photo_2026-05-06_14-02-57.jpg",
+            "extension": ".jpg",
+            "size": 105714,
+            "modified": 1778063585.5441735
+        },
+        {
+            "name": "photo_2026-05-06_14-03-08.jpg",
+            "path": "photo_2026-05-06_14-03-08.jpg",
+            "extension": ".jpg",
+            "size": 100461,
+            "modified": 1778063590.536851
+        },
+        {
+            "name": "photo_2026-05-06_14-03-14.jpg",
+            "path": "photo_2026-05-06_14-03-14.jpg",
+            "extension": ".jpg",
+            "size": 88957,
+            "modified": 1778063596.6406825
+        },
+        {
+            "name": "photo_2026-05-06_14-03-18.jpg",
+            "path": "photo_2026-05-06_14-03-18.jpg",
+            "extension": ".jpg",
+            "size": 88821,
+            "modified": 1778063600.769617
+        },
+        {
+            "name": "photo_2026-05-06_14-03-25.jpg",
+            "path": "photo_2026-05-06_14-03-25.jpg",
+            "extension": ".jpg",
+            "size": 48063,
+            "modified": 1778063607.701715
+        },
+        {
+            "name": "photo_2026-05-06_14-03-29.jpg",
+            "path": "photo_2026-05-06_14-03-29.jpg",
+            "extension": ".jpg",
+            "size": 48243,
+            "modified": 1778063612.0387135
+        },
+        {
+            "name": "photo_2026-05-06_14-04-02.jpg",
+            "path": "photo_2026-05-06_14-04-02.jpg",
+            "extension": ".jpg",
+            "size": 60979,
+            "modified": 1778063645.988093
+        },
+        {
+            "name": "photo_2026-05-09_18-40-19.jpg",
+            "path": "photo_2026-05-09_18-40-19.jpg",
+            "extension": ".jpg",
+            "size": 66892,
+            "modified": 1778339423.7024677
+        },
+        {
+            "name": "photo_2026-05-09_18-40-58.jpg",
+            "path": "photo_2026-05-09_18-40-58.jpg",
+            "extension": ".jpg",
+            "size": 49545,
+            "modified": 1778339462.9160216
+        },
+        {
+            "name": "photo_2026-05-09_18-41-06.jpg",
+            "path": "photo_2026-05-09_18-41-06.jpg",
+            "extension": ".jpg",
+            "size": 66305,
+            "modified": 1778339470.2504451
+        },
+        {
+            "name": "photo_2026-05-09_18-41-37.jpg",
+            "path": "photo_2026-05-09_18-41-37.jpg",
+            "extension": ".jpg",
+            "size": 74953,
+            "modified": 1778339501.14406
+        },
+        {
+            "name": "photo_2026-05-09_18-42-42.jpg",
+            "path": "photo_2026-05-09_18-42-42.jpg",
+            "extension": ".jpg",
+            "size": 54966,
+            "modified": 1778339565.1587422
+        },
+        {
+            "name": "photo_2026-05-09_18-43-02.jpg",
+            "path": "photo_2026-05-09_18-43-02.jpg",
+            "extension": ".jpg",
+            "size": 72500,
+            "modified": 1778339755.78323
+        },
+        {
+            "name": "photo_2026-05-10_12-13-00.jpg",
+            "path": "photo_2026-05-10_12-13-00.jpg",
+            "extension": ".jpg",
+            "size": 45008,
+            "modified": 1778402585.822295
+        },
+        {
+            "name": "photo_2026-05-10_12-13-37.jpg",
+            "path": "photo_2026-05-10_12-13-37.jpg",
+            "extension": ".jpg",
+            "size": 80950,
+            "modified": 1778402620.6905556
+        },
+        {
+            "name": "photo_2026-05-13_18-55-44.jpg",
+            "path": "photo_2026-05-13_18-55-44.jpg",
+            "extension": ".jpg",
+            "size": 62507,
+            "modified": 1778685948.158004
+        },
+        {
+            "name": "photo_2026-05-13_18-55-59.jpg",
+            "path": "photo_2026-05-13_18-55-59.jpg",
+            "extension": ".jpg",
+            "size": 108361,
+            "modified": 1778685963.0178752
+        },
+        {
+            "name": "photo_2026-05-16_10-59-37 (2).jpg",
+            "path": "photo_2026-05-16_10-59-37 (2).jpg",
+            "extension": ".jpg",
+            "size": 76452,
+            "modified": 1778917539.32353
+        },
+        {
+            "name": "photo_2026-05-16_10-59-37.jpg",
+            "path": "photo_2026-05-16_10-59-37.jpg",
+            "extension": ".jpg",
+            "size": 80126,
+            "modified": 1778917533.1156433
+        },
+        {
+            "name": "photo_2026-05-16_17-30-27.jpg",
+            "path": "photo_2026-05-16_17-30-27.jpg",
+            "extension": ".jpg",
+            "size": 62611,
+            "modified": 1778940030.961445
+        },
+        {
+            "name": "photo_2026-05-18_20-01-05.jpg",
+            "path": "photo_2026-05-18_20-01-05.jpg",
+            "extension": ".jpg",
+            "size": 57043,
+            "modified": 1779121867.645342
+        },
+        {
+            "name": "photo_2026-05-18_20-01-09.jpg",
+            "path": "photo_2026-05-18_20-01-09.jpg",
+            "extension": ".jpg",
+            "size": 61488,
+            "modified": 1779121871.350957
+        },
+        {
+            "name": "photo_2026-05-18_20-01-15.jpg",
+            "path": "photo_2026-05-18_20-01-15.jpg",
+            "extension": ".jpg",
+            "size": 56131,
+            "modified": 1779121876.7675054
+        },
+        {
+            "name": "photo_2026-05-19_00-32-01.jpg",
+            "path": "photo_2026-05-19_00-32-01.jpg",
+            "extension": ".jpg",
+            "size": 107686,
+            "modified": 1779138148.7592998
+        },
+        {
+            "name": "photo_2026-05-25_12-18-32.jpg",
+            "path": "photo_2026-05-25_12-18-32.jpg",
+            "extension": ".jpg",
+            "size": 47733,
+            "modified": 1779698920.0424788
+        },
+        {
+            "name": "photo_2026-05-25_14-47-46.jpg",
+            "path": "photo_2026-05-25_14-47-46.jpg",
+            "extension": ".jpg",
+            "size": 54921,
+            "modified": 1779707872.558859
+        },
+        {
+            "name": "photo_2026-05-25_14-48-04.jpg",
+            "path": "photo_2026-05-25_14-48-04.jpg",
+            "extension": ".jpg",
+            "size": 76463,
+            "modified": 1779707888.2957823
+        },
+        {
+            "name": "photo_2026-05-25_14-48-32.jpg",
+            "path": "photo_2026-05-25_14-48-32.jpg",
+            "extension": ".jpg",
+            "size": 58230,
+            "modified": 1779707915.0783272
+        },
+        {
+            "name": "photo_2026-05-25_14-48-44.jpg",
+            "path": "photo_2026-05-25_14-48-44.jpg",
+            "extension": ".jpg",
+            "size": 56721,
+            "modified": 1779707928.1088126
+        },
+        {
+            "name": "photo_2026-05-25_14-48-58.jpg",
+            "path": "photo_2026-05-25_14-48-58.jpg",
+            "extension": ".jpg",
+            "size": 50376,
+            "modified": 1779707941.727132
+        },
+        {
+            "name": "photo_2026-06-27_14-29-35.jpg",
+            "path": "photo_2026-06-27_14-29-35.jpg",
+            "extension": ".jpg",
+            "size": 70076,
+            "modified": 1782558012.5827866
+        },
+        {
+            "name": "photo_2026-06-27_14-30-18.jpg",
+            "path": "photo_2026-06-27_14-30-18.jpg",
+            "extension": ".jpg",
+            "size": 72684,
+            "modified": 1782558020.5800223
+        },
+        {
+            "name": "photo_2026-06-27_14-30-28.jpg",
+            "path": "photo_2026-06-27_14-30-28.jpg",
+            "extension": ".jpg",
+            "size": 34076,
+            "modified": 1782558030.9537885
+        },
+        {
+            "name": "photo_2026-06-27_14-30-34.jpg",
+            "path": "photo_2026-06-27_14-30-34.jpg",
+            "extension": ".jpg",
+            "size": 60026,
+            "modified": 1782558036.398547
+        },
+        {
+            "name": "photo_2026-06-27_14-30-40.jpg",
+            "path": "photo_2026-06-27_14-30-40.jpg",
+            "extension": ".jpg",
+            "size": 55632,
+            "modified": 1782558043.1654105
+        },
+        {
+            "name": "photo_2026-06-27_14-30-51.jpg",
+            "path": "photo_2026-06-27_14-30-51.jpg",
+            "extension": ".jpg",
+            "size": 43086,
+            "modified": 1782558053.4701655
+        },
+        {
+            "name": "photo_2026-06-27_14-31-04.jpg",
+            "path": "photo_2026-06-27_14-31-04.jpg",
+            "extension": ".jpg",
+            "size": 77467,
+            "modified": 1782558066.7844515
+        },
+        {
+            "name": "photo_2026-06-27_14-31-10.jpg",
+            "path": "photo_2026-06-27_14-31-10.jpg",
+            "extension": ".jpg",
+            "size": 43437,
+            "modified": 1782558073.6662552
+        },
+        {
+            "name": "photo_2026-06-27_14-31-17.jpg",
+            "path": "photo_2026-06-27_14-31-17.jpg",
+            "extension": ".jpg",
+            "size": 43437,
+            "modified": 1782558080.4031584
+        },
+        {
+            "name": "photo_2026-06-27_14-31-32.jpg",
+            "path": "photo_2026-06-27_14-31-32.jpg",
+            "extension": ".jpg",
+            "size": 55632,
+            "modified": 1782558095.3001623
+        },
+        {
+            "name": "photo_2026-06-27_14-31-38.jpg",
+            "path": "photo_2026-06-27_14-31-38.jpg",
+            "extension": ".jpg",
+            "size": 46457,
+            "modified": 1782558102.0157473
+        },
+        {
+            "name": "photo_2026-06-27_14-31-45.jpg",
+            "path": "photo_2026-06-27_14-31-45.jpg",
+            "extension": ".jpg",
+            "size": 61678,
+            "modified": 1782558107.7715795
+        },
+        {
+            "name": "photo_2026-06-27_14-31-50.jpg",
+            "path": "photo_2026-06-27_14-31-50.jpg",
+            "extension": ".jpg",
+            "size": 43086,
+            "modified": 1782558112.7888095
+        },
+        {
+            "name": "photo_2026-06-27_14-32-01.jpg",
+            "path": "photo_2026-06-27_14-32-01.jpg",
+            "extension": ".jpg",
+            "size": 77467,
+            "modified": 1782558123.8807714
+        },
+        {
+            "name": "photo_2026-06-27_14-32-18.jpg",
+            "path": "photo_2026-06-27_14-32-18.jpg",
+            "extension": ".jpg",
+            "size": 57668,
+            "modified": 1782558141.08804
+        },
+        {
+            "name": "photo_2026-06-27_14-32-23.jpg",
+            "path": "photo_2026-06-27_14-32-23.jpg",
+            "extension": ".jpg",
+            "size": 69680,
+            "modified": 1782558146.535225
+        },
+        {
+            "name": "photo_2026-06-27_14-32-29.jpg",
+            "path": "photo_2026-06-27_14-32-29.jpg",
+            "extension": ".jpg",
+            "size": 77844,
+            "modified": 1782558152.4491892
+        },
+        {
+            "name": "photo_2026-06-27_14-32-37.jpg",
+            "path": "photo_2026-06-27_14-32-37.jpg",
+            "extension": ".jpg",
+            "size": 53880,
+            "modified": 1782558159.2134016
+        },
+        {
+            "name": "photo_2026-06-27_14-32-41.jpg",
+            "path": "photo_2026-06-27_14-32-41.jpg",
+            "extension": ".jpg",
+            "size": 58120,
+            "modified": 1782558164.222754
+        },
+        {
+            "name": "photo_2026-06-27_14-32-47.jpg",
+            "path": "photo_2026-06-27_14-32-47.jpg",
+            "extension": ".jpg",
+            "size": 54494,
+            "modified": 1782558170.7708433
+        },
+        {
+            "name": "photo_2026-06-27_14-32-56.jpg",
+            "path": "photo_2026-06-27_14-32-56.jpg",
+            "extension": ".jpg",
+            "size": 47642,
+            "modified": 1782558179.3797474
+        },
+        {
+            "name": "photo_2026-06-27_14-33-02.jpg",
+            "path": "photo_2026-06-27_14-33-02.jpg",
+            "extension": ".jpg",
+            "size": 65812,
+            "modified": 1782558184.2457552
+        },
+        {
+            "name": "photo_2026-06-27_14-33-06.jpg",
+            "path": "photo_2026-06-27_14-33-06.jpg",
+            "extension": ".jpg",
+            "size": 59848,
+            "modified": 1782558189.05776
+        },
+        {
+            "name": "photo_2026-06-27_14-33-11.jpg",
+            "path": "photo_2026-06-27_14-33-11.jpg",
+            "extension": ".jpg",
+            "size": 64202,
+            "modified": 1782558194.6981442
+        },
+        {
+            "name": "photo_2026-06-27_14-33-25.jpg",
+            "path": "photo_2026-06-27_14-33-25.jpg",
+            "extension": ".jpg",
+            "size": 68218,
+            "modified": 1782558207.2748332
+        },
+        {
+            "name": "photo_2026-06-27_14-33-30.jpg",
+            "path": "photo_2026-06-27_14-33-30.jpg",
+            "extension": ".jpg",
+            "size": 80602,
+            "modified": 1782558212.2802007
+        },
+        {
+            "name": "photo_2026-06-27_14-33-34.jpg",
+            "path": "photo_2026-06-27_14-33-34.jpg",
+            "extension": ".jpg",
+            "size": 61975,
+            "modified": 1782558216.6281269
+        },
+        {
+            "name": "photo_2026-06-27_14-33-39.jpg",
+            "path": "photo_2026-06-27_14-33-39.jpg",
+            "extension": ".jpg",
+            "size": 38945,
+            "modified": 1782558224.0982091
+        },
+        {
+            "name": "photo_2026-06-27_14-33-50.jpg",
+            "path": "photo_2026-06-27_14-33-50.jpg",
+            "extension": ".jpg",
+            "size": 55195,
+            "modified": 1782558232.9110045
+        },
+        {
+            "name": "photo_2026-08-09_18-08-10.jpg",
+            "path": "photo_2026-08-09_18-08-10.jpg",
+            "extension": ".jpg",
+            "size": 66536,
+            "modified": 1786537805.9991798
+        },
+        {
+            "name": "photo_2026-08-26_21-19-18.jpg",
+            "path": "photo_2026-08-26_21-19-18.jpg",
+            "extension": ".jpg",
+            "size": 87780,
+            "modified": 1787766566.5762599
+        },
+        {
+            "name": "photo_2026-08-26_21-19-28.jpg",
+            "path": "photo_2026-08-26_21-19-28.jpg",
+            "extension": ".jpg",
+            "size": 64594,
+            "modified": 1787766570.3838255
+        },
+        {
+            "name": "photo_2026-08-26_21-19-32.jpg",
+            "path": "photo_2026-08-26_21-19-32.jpg",
+            "extension": ".jpg",
+            "size": 49841,
+            "modified": 1787766574.1256576
+        },
+        {
+            "name": "photo_2026-08-26_21-19-35.jpg",
+            "path": "photo_2026-08-26_21-19-35.jpg",
+            "extension": ".jpg",
+            "size": 67666,
+            "modified": 1787766577.6127899
+        },
+        {
+            "name": "photo_2026-08-28_13-14-20.jpg",
+            "path": "photo_2026-08-28_13-14-20.jpg",
+            "extension": ".jpg",
+            "size": 43909,
+            "modified": 1787910263.36997
+        },
+        {
+            "name": "photo_2026-08-28_13-14-25.jpg",
+            "path": "photo_2026-08-28_13-14-25.jpg",
+            "extension": ".jpg",
+            "size": 53200,
+            "modified": 1787910266.9303591
+        },
+        {
+            "name": "photo_2026-08-28_13-14-28.jpg",
+            "path": "photo_2026-08-28_13-14-28.jpg",
+            "extension": ".jpg",
+            "size": 58398,
+            "modified": 1787910270.4979959
+        },
+        {
+            "name": "photo_2026-09-08_15-08-17.jpg",
+            "path": "photo_2026-09-08_15-08-17.jpg",
+            "extension": ".jpg",
+            "size": 58876,
+            "modified": 1788867501.5706272
+        },
+        {
+            "name": "photo_2026-09-08_15-08-27.jpg",
+            "path": "photo_2026-09-08_15-08-27.jpg",
+            "extension": ".jpg",
+            "size": 54938,
+            "modified": 1788867509.6705358
+        },
+        {
+            "name": "photo_2026-09-08_15-08-35.jpg",
+            "path": "photo_2026-09-08_15-08-35.jpg",
+            "extension": ".jpg",
+            "size": 64620,
+            "modified": 1788867517.3681982
+        },
+        {
+            "name": "photo_2026-09-08_15-08-43.jpg",
+            "path": "photo_2026-09-08_15-08-43.jpg",
+            "extension": ".jpg",
+            "size": 55908,
+            "modified": 1788867525.4252381
+        },
+        {
+            "name": "photo_2026-09-08_15-08-49.jpg",
+            "path": "photo_2026-09-08_15-08-49.jpg",
+            "extension": ".jpg",
+            "size": 62405,
+            "modified": 1788867534.3601055
+        },
+        {
+            "name": "photo_2026-09-08_15-08-57.jpg",
+            "path": "photo_2026-09-08_15-08-57.jpg",
+            "extension": ".jpg",
+            "size": 58414,
+            "modified": 1788867541.0257237
+        },
+        {
+            "name": "photo_2026-09-09_14-25-39.jpg",
+            "path": "photo_2026-09-09_14-25-39.jpg",
+            "extension": ".jpg",
+            "size": 46614,
+            "modified": 1788951343.7470043
+        },
+        {
+            "name": "photo_2026-09-12_12-41-37.jpg",
+            "path": "photo_2026-09-12_12-41-37.jpg",
+            "extension": ".jpg",
+            "size": 111402,
+            "modified": 1789204299.9616256
+        },
+        {
+            "name": "photo_2026-10-02_22-28-14.jpg",
+            "path": "photo_2026-10-02_22-28-14.jpg",
+            "extension": ".jpg",
+            "size": 47509,
+            "modified": 1790967498.8569012
+        },
+        {
+            "name": "photo_2026-10-02_22-28-22.jpg",
+            "path": "photo_2026-10-02_22-28-22.jpg",
+            "extension": ".jpg",
+            "size": 54565,
+            "modified": 1790967528.7544358
+        },
+        {
+            "name": "photo_2026-10-02_22-28-55.jpg",
+            "path": "photo_2026-10-02_22-28-55.jpg",
+            "extension": ".jpg",
+            "size": 52508,
+            "modified": 1790967536.7839737
+        },
+        {
+            "name": "photo_2026-10-02_22-28-58.jpg",
+            "path": "photo_2026-10-02_22-28-58.jpg",
+            "extension": ".jpg",
+            "size": 46279,
+            "modified": 1790967540.4242907
+        },
+        {
+            "name": "photo_2026-10-06_14-33-58.jpg",
+            "path": "photo_2026-10-06_14-33-58.jpg",
+            "extension": ".jpg",
+            "size": 59860,
+            "modified": 1791287300.0713215
+        },
+        {
+            "name": "photo_2026-10-06_14-34-03.jpg",
+            "path": "photo_2026-10-06_14-34-03.jpg",
+            "extension": ".jpg",
+            "size": 76401,
+            "modified": 1791287318.3010356
+        },
+        {
+            "name": "photo_2026-10-06_14-34-08.jpg",
+            "path": "photo_2026-10-06_14-34-08.jpg",
+            "extension": ".jpg",
+            "size": 67386,
+            "modified": 1791287332.341104
+        },
+        {
+            "name": "photo_2026-10-06_14-34-09.jpg",
+            "path": "photo_2026-10-06_14-34-09.jpg",
+            "extension": ".jpg",
+            "size": 71587,
+            "modified": 1791287337.1487284
+        },
+        {
+            "name": "photo_2026-10-06_14-34-13.jpg",
+            "path": "photo_2026-10-06_14-34-13.jpg",
+            "extension": ".jpg",
+            "size": 79490,
+            "modified": 1791287342.5306852
+        },
+        {
+            "name": "photo_2026-10-06_14-34-16.jpg",
+            "path": "photo_2026-10-06_14-34-16.jpg",
+            "extension": ".jpg",
+            "size": 65324,
+            "modified": 1791287347.1098287
+        },
+        {
+            "name": "photo_2026-10-06_14-34-17.jpg",
+            "path": "photo_2026-10-06_14-34-17.jpg",
+            "extension": ".jpg",
+            "size": 69066,
+            "modified": 1791287351.3977566
+        },
+        {
+            "name": "photo_2026-10-06_14-34-20.jpg",
+            "path": "photo_2026-10-06_14-34-20.jpg",
+            "extension": ".jpg",
+            "size": 68850,
+            "modified": 1791287355.6324377
+        },
+        {
+            "name": "photo_2026-10-06_14-34-23.jpg",
+            "path": "photo_2026-10-06_14-34-23.jpg",
+            "extension": ".jpg",
+            "size": 76675,
+            "modified": 1791287360.1031678
+        },
+        {
+            "name": "photo_2026-10-06_14-35-01.jpg",
+            "path": "photo_2026-10-06_14-35-01.jpg",
+            "extension": ".jpg",
+            "size": 84185,
+            "modified": 1791287411.8551202
+        },
+        {
+            "name": "photo_2026-10-06_14-35-06.jpg",
+            "path": "photo_2026-10-06_14-35-06.jpg",
+            "extension": ".jpg",
+            "size": 79458,
+            "modified": 1791287417.0372558
+        },
+        {
+            "name": "photo_2026-10-06_14-35-07.jpg",
+            "path": "photo_2026-10-06_14-35-07.jpg",
+            "extension": ".jpg",
+            "size": 69532,
+            "modified": 1791287422.4683022
+        },
+        {
+            "name": "photo_2026-10-06_14-35-09.jpg",
+            "path": "photo_2026-10-06_14-35-09.jpg",
+            "extension": ".jpg",
+            "size": 54736,
+            "modified": 1791287426.838734
+        },
+        {
+            "name": "photo_2026-10-06_14-35-11.jpg",
+            "path": "photo_2026-10-06_14-35-11.jpg",
+            "extension": ".jpg",
+            "size": 70308,
+            "modified": 1791287432.7390175
+        },
+        {
+            "name": "photo_2026-10-06_14-35-14.jpg",
+            "path": "photo_2026-10-06_14-35-14.jpg",
+            "extension": ".jpg",
+            "size": 57960,
+            "modified": 1791287437.3872602
+        },
+        {
+            "name": "photo_2026-10-09_20-06-25.jpg",
+            "path": "photo_2026-10-09_20-06-25.jpg",
+            "extension": ".jpg",
+            "size": 129583,
+            "modified": 1791563788.6858768
+        },
+        {
+            "name": "photo_2026-10-10_22-02-01.jpg",
+            "path": "photo_2026-10-10_22-02-01.jpg",
+            "extension": ".jpg",
+            "size": 70448,
+            "modified": 1791657124.242555
+        },
+        {
+            "name": "photo_2026-10-16_14-06-34.jpg",
+            "path": "photo_2026-10-16_14-06-34.jpg",
+            "extension": ".jpg",
+            "size": 52001,
+            "modified": 1792146996.7044494
+        },
+        {
+            "name": "photo_2026-10-16_14-06-39.jpg",
+            "path": "photo_2026-10-16_14-06-39.jpg",
+            "extension": ".jpg",
+            "size": 94632,
+            "modified": 1792147001.775918
+        },
+        {
+            "name": "photo_2026-10-19_20-35-33.jpg",
+            "path": "photo_2026-10-19_20-35-33.jpg",
+            "extension": ".jpg",
+            "size": 48891,
+            "modified": 1792429543.2586713
+        },
+        {
+            "name": "photo_2026-10-19_20-35-46.jpg",
+            "path": "photo_2026-10-19_20-35-46.jpg",
+            "extension": ".jpg",
+            "size": 51760,
+            "modified": 1792429550.0420728
+        },
+        {
+            "name": "photo_2026-10-19_20-35-53.jpg",
+            "path": "photo_2026-10-19_20-35-53.jpg",
+            "extension": ".jpg",
+            "size": 57794,
+            "modified": 1792429555.1569784
+        },
+        {
+            "name": "photo_2026-10-22_20-30-13.jpg",
+            "path": "photo_2026-10-22_20-30-13.jpg",
+            "extension": ".jpg",
+            "size": 97535,
+            "modified": 1792688424.5808935
+        },
+        {
+            "name": "photo_2026-10-22_20-30-26.jpg",
+            "path": "photo_2026-10-22_20-30-26.jpg",
+            "extension": ".jpg",
+            "size": 96313,
+            "modified": 1792688428.009451
+        },
+        {
+            "name": "photo_2026-10-22_20-30-31.jpg",
+            "path": "photo_2026-10-22_20-30-31.jpg",
+            "extension": ".jpg",
+            "size": 143829,
+            "modified": 1792688433.7695942
+        },
+        {
+            "name": "photo_2026-10-23_14-48-47.jpg",
+            "path": "photo_2026-10-23_14-48-47.jpg",
+            "extension": ".jpg",
+            "size": 134973,
+            "modified": 1792754330.7295284
+        },
+        {
+            "name": "photo_2026-11-02_21-33-22.jpg",
+            "path": "photo_2026-11-02_21-33-22.jpg",
+            "extension": ".jpg",
+            "size": 72322,
+            "modified": 1793642612.627679
+        },
+        {
+            "name": "photo_2026-11-06_17-27-00.jpg",
+            "path": "photo_2026-11-06_17-27-00.jpg",
+            "extension": ".jpg",
+            "size": 107768,
+            "modified": 1793973422.9393835
+        },
+        {
+            "name": "photo_2026-11-06_17-27-05.jpg",
+            "path": "photo_2026-11-06_17-27-05.jpg",
+            "extension": ".jpg",
+            "size": 86591,
+            "modified": 1793973428.0729175
+        },
+        {
+            "name": "photo_2026-11-06_17-41-53.jpg",
+            "path": "photo_2026-11-06_17-41-53.jpg",
+            "extension": ".jpg",
+            "size": 83823,
+            "modified": 1793974315.6211677
+        },
+        {
+            "name": "photo_2026-11-07_20-21-26.jpg",
+            "path": "photo_2026-11-07_20-21-26.jpg",
+            "extension": ".jpg",
+            "size": 79684,
+            "modified": 1794070288.3271132
+        },
+        {
+            "name": "photo_2026-11-07_20-27-05.jpg",
+            "path": "photo_2026-11-07_20-27-05.jpg",
+            "extension": ".jpg",
+            "size": 107404,
+            "modified": 1794070627.0175867
+        },
+        {
+            "name": "photo_2026-11-09_22-58-04.jpg",
+            "path": "photo_2026-11-09_22-58-04.jpg",
+            "extension": ".jpg",
+            "size": 38122,
+            "modified": 1794252489.576489
+        },
+        {
+            "name": "photo_2026-11-09_22-58-20.jpg",
+            "path": "photo_2026-11-09_22-58-20.jpg",
+            "extension": ".jpg",
+            "size": 35475,
+            "modified": 1794252509.2498713
+        },
+        {
+            "name": "photo_2026-11-09_22-59-32.jpg",
+            "path": "photo_2026-11-09_22-59-32.jpg",
+            "extension": ".jpg",
+            "size": 54193,
+            "modified": 1794252574.2931533
+        },
+        {
+            "name": "photo_2026-11-10_18-43-13.jpg",
+            "path": "photo_2026-11-10_18-43-13.jpg",
+            "extension": ".jpg",
+            "size": 98919,
+            "modified": 1794323598.044967
+        },
+        {
+            "name": "photo_2026-11-14_22-36-36.jpg",
+            "path": "photo_2026-11-14_22-36-36.jpg",
+            "extension": ".jpg",
+            "size": 55649,
+            "modified": 1794683198.7544074
+        },
+        {
+            "name": "photo_2026-11-14_22-36-40.jpg",
+            "path": "photo_2026-11-14_22-36-40.jpg",
+            "extension": ".jpg",
+            "size": 71946,
+            "modified": 1794683202.7583807
+        },
+        {
+            "name": "photo_2026-11-15_20-44-30.jpg",
+            "path": "photo_2026-11-15_20-44-30.jpg",
+            "extension": ".jpg",
+            "size": 68179,
+            "modified": 1794762871.8583868
+        },
+        {
+            "name": "photo_2026-11-15_20-44-34.jpg",
+            "path": "photo_2026-11-15_20-44-34.jpg",
+            "extension": ".jpg",
+            "size": 14554,
+            "modified": 1794762876.3821537
+        },
+        {
+            "name": "photo_2026-11-15_20-44-34.psd",
+            "path": "photo_2026-11-15_20-44-34.psd",
+            "extension": ".psd",
+            "size": 635669,
+            "modified": 1794767401.2485292
+        },
+        {
+            "name": "photo_2026-11-15_20-44-38.jpg",
+            "path": "photo_2026-11-15_20-44-38.jpg",
+            "extension": ".jpg",
+            "size": 5439,
+            "modified": 1794762880.0062456
+        },
+        {
+            "name": "photo_2026-11-15_20-44-42.jpg",
+            "path": "photo_2026-11-15_20-44-42.jpg",
+            "extension": ".jpg",
+            "size": 3542,
+            "modified": 1794762883.5586157
+        },
+        {
+            "name": "photo_2026-11-15_20-44-46.jpg",
+            "path": "photo_2026-11-15_20-44-46.jpg",
+            "extension": ".jpg",
+            "size": 7627,
+            "modified": 1794762888.455153
+        },
+        {
+            "name": "photo_2026-11-16_14-43-58.jpg",
+            "path": "photo_2026-11-16_14-43-58.jpg",
+            "extension": ".jpg",
+            "size": 96478,
+            "modified": 1794827641.443978
+        },
+        {
+            "name": "photo_2026-11-16_14-44-02.jpg",
+            "path": "photo_2026-11-16_14-44-02.jpg",
+            "extension": ".jpg",
+            "size": 65759,
+            "modified": 1794827777.8627777
+        },
+        {
+            "name": "photo_2026-11-16_14-44-05.jpg",
+            "path": "photo_2026-11-16_14-44-05.jpg",
+            "extension": ".jpg",
+            "size": 129552,
+            "modified": 1794827647.1686966
+        },
+        {
+            "name": "photo_2026-11-16_14-44-08.jpg",
+            "path": "photo_2026-11-16_14-44-08.jpg",
+            "extension": ".jpg",
+            "size": 69888,
+            "modified": 1794827649.8742175
+        },
+        {
+            "name": "photo_2026-11-16_14-44-11.jpg",
+            "path": "photo_2026-11-16_14-44-11.jpg",
+            "extension": ".jpg",
+            "size": 83314,
+            "modified": 1794827652.6262863
+        },
+        {
+            "name": "photo_2026-11-16_22-57-49.jpg",
+            "path": "photo_2026-11-16_22-57-49.jpg",
+            "extension": ".jpg",
+            "size": 77315,
+            "modified": 1794857271.656664
+        },
+        {
+            "name": "photo_2026-11-16_22-57-52.jpg",
+            "path": "photo_2026-11-16_22-57-52.jpg",
+            "extension": ".jpg",
+            "size": 72885,
+            "modified": 1794857274.4294567
+        },
+        {
+            "name": "photo_2026-11-20_18-28-31.jpg",
+            "path": "photo_2026-11-20_18-28-31.jpg",
+            "extension": ".jpg",
+            "size": 69586,
+            "modified": 1795186719.1642995
+        },
+        {
+            "name": "photo_2026-11-20_18-28-40.jpg",
+            "path": "photo_2026-11-20_18-28-40.jpg",
+            "extension": ".jpg",
+            "size": 77258,
+            "modified": 1795186722.3694508
+        },
+        {
+            "name": "photo_2026-11-20_18-30-47.jpg",
+            "path": "photo_2026-11-20_18-30-47.jpg",
+            "extension": ".jpg",
+            "size": 107349,
+            "modified": 1795186850.660463
+        },
+        {
+            "name": "photo_2026-11-20_18-30-53.jpg",
+            "path": "photo_2026-11-20_18-30-53.jpg",
+            "extension": ".jpg",
+            "size": 80240,
+            "modified": 1795186855.1801627
+        },
+        {
+            "name": "photo_2026-11-20_18-30-57.jpg",
+            "path": "photo_2026-11-20_18-30-57.jpg",
+            "extension": ".jpg",
+            "size": 74866,
+            "modified": 1795186858.4866579
+        },
+        {
+            "name": "photo_2026-11-25_10-41-46.jpg",
+            "path": "photo_2026-11-25_10-41-46.jpg",
+            "extension": ".jpg",
+            "size": 43097,
+            "modified": 1795590713.810286
+        },
+        {
+            "name": "photo_2026-11-25_10-41-55.jpg",
+            "path": "photo_2026-11-25_10-41-55.jpg",
+            "extension": ".jpg",
+            "size": 60638,
+            "modified": 1795590717.422695
+        },
+        {
+            "name": "photo_2026-11-25_10-42-01.jpg",
+            "path": "photo_2026-11-25_10-42-01.jpg",
+            "extension": ".jpg",
+            "size": 46934,
+            "modified": 1795590722.731105
+        },
+        {
+            "name": "photo_2_2026-05-02_09-48-19.jpg",
+            "path": "photo_2_2026-05-02_09-48-19.jpg",
+            "extension": ".jpg",
+            "size": 50374,
+            "modified": 1777702699.5198383
+        },
+        {
+            "name": "photo_3_2026-05-02_09-48-19.jpg",
+            "path": "photo_3_2026-05-02_09-48-19.jpg",
+            "extension": ".jpg",
+            "size": 48061,
+            "modified": 1777702699.5198383
+        },
+        {
+            "name": "photo_4_2026-05-02_09-48-19.jpg",
+            "path": "photo_4_2026-05-02_09-48-19.jpg",
+            "extension": ".jpg",
+            "size": 55149,
+            "modified": 1777702699.5213544
+        },
+        {
+            "name": "photo_5_2026-05-02_09-48-19.jpg",
+            "path": "photo_5_2026-05-02_09-48-19.jpg",
+            "extension": ".jpg",
+            "size": 88154,
+            "modified": 1777702699.5223663
+        },
+        {
+            "name": "taklif_motaleat_8_athar_bastani.pdf",
+            "path": "taklif_motaleat_8_athar_bastani.pdf",
+            "extension": ".pdf",
+            "size": 2800198,
+            "modified": 1793115450.9448998
+        },
+        {
+            "name": "TouchStone-3-Workbook.pdf",
+            "path": "TouchStone-3-Workbook.pdf",
+            "extension": ".pdf",
+            "size": 34559912,
+            "modified": 1785868651.3559039
+        },
+        {
+            "name": "Untitled-1.psd",
+            "path": "Untitled-1.psd",
+            "extension": ".psd",
+            "size": 565920,
+            "modified": 1794767391.0186532
+        },
+        {
+            "name": "video_2026-11-15_20-44-22.mp4",
+            "path": "video_2026-11-15_20-44-22.mp4",
+            "extension": ".mp4",
+            "size": 1314028,
+            "modified": 1794762866.0870512
+        },
+        {
+            "name": "\u0627\u0646\u062f\u06cc\u0634\u0647 \u0648 \u062a\u062d\u0642\u06cc\u0642 \u2013 \u062f\u0631\u0633 \u0627\u0648\u0644 (\u062f\u06cc\u0646 \u0648 \u0632\u0646\u062f\u06af\u06cc\u060c \u067e\u0627\u06cc\u0647\u06cc \u06cc\u0627\u0632\u062f\u0647\u0645).docx",
+            "path": "\u0627\u0646\u062f\u06cc\u0634\u0647 \u0648 \u062a\u062d\u0642\u06cc\u0642 \u2013 \u062f\u0631\u0633 \u0627\u0648\u0644 (\u062f\u06cc\u0646 \u0648 \u0632\u0646\u062f\u06af\u06cc\u060c \u067e\u0627\u06cc\u0647\u06cc \u06cc\u0627\u0632\u062f\u0647\u0645).docx",
+            "extension": ".docx",
+            "size": 5661,
+            "modified": 1793975877.2263842
+        },
+        {
+            "name": "\u0627\u0646\u062f\u06cc\u0634\u0647 \u0648 \u062a\u062d\u0642\u06cc\u0642 \u2013 \u062f\u0631\u0633 \u0627\u0648\u0644 (\u062f\u06cc\u0646 \u0648 \u0632\u0646\u062f\u06af\u06cc\u060c \u067e\u0627\u06cc\u0647\u06cc \u06cc\u0627\u0632\u062f\u0647\u0645).pdf",
+            "path": "\u0627\u0646\u062f\u06cc\u0634\u0647 \u0648 \u062a\u062d\u0642\u06cc\u0642 \u2013 \u062f\u0631\u0633 \u0627\u0648\u0644 (\u062f\u06cc\u0646 \u0648 \u0632\u0646\u062f\u06af\u06cc\u060c \u067e\u0627\u06cc\u0647\u06cc \u06cc\u0627\u0632\u062f\u0647\u0645).pdf",
+            "extension": ".pdf",
+            "size": 82318,
+            "modified": 1793975819.111307
+        },
+        {
+            "name": "\u0627\u0646\u062f\u06cc\u0634\u0647 \u0648 \u062a\u062d\u0642\u06cc\u0642 \u2013 \u062f\u0631\u0633 \u062f\u0648\u0645 (\u062f\u06cc\u0646 \u0648 \u0632\u0646\u062f\u06af\u06cc\u060c \u067e\u0627\u06cc\u0647\u06cc \u06cc\u0627\u0632\u062f\u0647\u0645).docx",
+            "path": "\u0627\u0646\u062f\u06cc\u0634\u0647 \u0648 \u062a\u062d\u0642\u06cc\u0642 \u2013 \u062f\u0631\u0633 \u062f\u0648\u0645 (\u062f\u06cc\u0646 \u0648 \u0632\u0646\u062f\u06af\u06cc\u060c \u067e\u0627\u06cc\u0647\u06cc \u06cc\u0627\u0632\u062f\u0647\u0645).docx",
+            "extension": ".docx",
+            "size": 5405,
+            "modified": 1793976116.578645
+        },
+        {
+            "name": "\u062a.pdf",
+            "path": "\u062a.pdf",
+            "extension": ".pdf",
+            "size": 3682011,
+            "modified": 1785868784.469708
+        },
+        {
+            "name": "\u062a\u0645\u0631\u06cc\u0646 \u0627\u0648\u0644 \u0641\u062a\u0648\u0634\u0627\u067e.psd",
+            "path": "\u062a\u0645\u0631\u06cc\u0646 \u0627\u0648\u0644 \u0641\u062a\u0648\u0634\u0627\u067e.psd",
+            "extension": ".psd",
+            "size": 416327,
+            "modified": 1794765053.6263309
+        },
+        {
+            "name": "\u062a\u0645\u0631\u06cc\u0646 \u062f\u0648\u0645 \u0641\u062a\u0648\u0634\u0627\u067e.psd",
+            "path": "\u062a\u0645\u0631\u06cc\u0646 \u062f\u0648\u0645 \u0641\u062a\u0648\u0634\u0627\u067e.psd",
+            "extension": ".psd",
+            "size": 345685,
+            "modified": 1794765624.7308064
+        },
+        {
+            "name": "\u062a\u0645\u0631\u06cc\u0646 \u0633\u0648\u0645.psd",
+            "path": "\u062a\u0645\u0631\u06cc\u0646 \u0633\u0648\u0645.psd",
+            "extension": ".psd",
+            "size": 520604,
+            "modified": 1794766084.9088287
+        },
+        {
+            "name": "\u062a\u0648\u0644\u06cc\u062f \u0645\u062d\u062a\u0648\u0627\u06cc \u0631\u0627\u06cc\u0627\u0646\u0647 \u0627\u06cc.pdf",
+            "path": "\u062a\u0648\u0644\u06cc\u062f \u0645\u062d\u062a\u0648\u0627\u06cc \u0631\u0627\u06cc\u0627\u0646\u0647 \u0627\u06cc.pdf",
+            "extension": ".pdf",
+            "size": 10870518,
+            "modified": 1793560602.969337
+        },
+        {
+            "name": "\u062a\u0648\u0644\u06cc\u062f \u0645\u062d\u062a\u0648\u0627\u06cc \u0631\u0627\u06cc\u0627\u0646\u0647 \u0627\u06ccjlvdk.pdf",
+            "path": "\u062a\u0648\u0644\u06cc\u062f \u0645\u062d\u062a\u0648\u0627\u06cc \u0631\u0627\u06cc\u0627\u0646\u0647 \u0627\u06ccjlvdk.pdf",
+            "extension": ".pdf",
+            "size": 4096263,
+            "modified": 1794165570.4737065
+        },
+        {
+            "name": "\u062c\u0632\u0648\u0647_\u0628\u0627\u0632\u0646\u0648\u06cc\u0633\u06cc_\u0634\u062f\u0647_\u067e\u0648\u062f\u0645\u0627\u0646_\u0627\u0648\u0644_\u067e\u0627\u06cc\u062a\u0648\u0646 (2).docx",
+            "path": "\u062c\u0632\u0648\u0647_\u0628\u0627\u0632\u0646\u0648\u06cc\u0633\u06cc_\u0634\u062f\u0647_\u067e\u0648\u062f\u0645\u0627\u0646_\u0627\u0648\u0644_\u067e\u0627\u06cc\u062a\u0648\u0646 (2).docx",
+            "extension": ".docx",
+            "size": 20030,
+            "modified": 1794683478.5485916
+        },
+        {
+            "name": "\u062c\u0632\u0648\u0647_\u0628\u0627\u0632\u0646\u0648\u06cc\u0633\u06cc_\u0634\u062f\u0647_\u067e\u0648\u062f\u0645\u0627\u0646_\u0627\u0648\u0644_\u067e\u0627\u06cc\u062a\u0648\u0646.docx",
+            "path": "\u062c\u0632\u0648\u0647_\u0628\u0627\u0632\u0646\u0648\u06cc\u0633\u06cc_\u0634\u062f\u0647_\u067e\u0648\u062f\u0645\u0627\u0646_\u0627\u0648\u0644_\u067e\u0627\u06cc\u062a\u0648\u0646.docx",
+            "extension": ".docx",
+            "size": 55491,
+            "modified": 1794426408.1626787
+        },
+        {
+            "name": "\u062f\u0627\u0646\u06cc\u0627\u0644 \u06a9\u0631\u0645\u06cc 1.pdf",
+            "path": "\u062f\u0627\u0646\u06cc\u0627\u0644 \u06a9\u0631\u0645\u06cc 1.pdf",
+            "extension": ".pdf",
+            "size": 642357,
+            "modified": 1777968637.3667576
+        },
+        {
+            "name": "\u062f\u0627\u0646\u06cc\u0627\u0644 \u06a9\u0631\u0645\u06cc.pdf",
+            "path": "\u062f\u0627\u0646\u06cc\u0627\u0644 \u06a9\u0631\u0645\u06cc.pdf",
+            "extension": ".pdf",
+            "size": 527984,
+            "modified": 1777968426.6641874
+        },
+        {
+            "name": "\u062f\u0647 \u0633\u0624\u0627\u0644 \u0645\u0647\u0645 \u062a\u0641\u06a9\u0631 \u0648 \u0633\u0648\u0627\u062f \u0631\u0633\u0627\u0646\u0647\u0627\u06cc (\u0641\u0635\u0644 \u06f1 \u0648 \u06f2).docx",
+            "path": "\u062f\u0647 \u0633\u0624\u0627\u0644 \u0645\u0647\u0645 \u062a\u0641\u06a9\u0631 \u0648 \u0633\u0648\u0627\u062f \u0631\u0633\u0627\u0646\u0647\u0627\u06cc (\u0641\u0635\u0644 \u06f1 \u0648 \u06f2).docx",
+            "extension": ".docx",
+            "size": 6784,
+            "modified": 1793976978.7089489
+        },
+        {
+            "name": "\u062f\u0647 \u0633\u0648\u0627\u0644 \u0627\u0648\u0644.pdf",
+            "path": "\u062f\u0647 \u0633\u0648\u0627\u0644 \u0627\u0648\u0644.pdf",
+            "extension": ".pdf",
+            "size": 3440401,
+            "modified": 1793976710.3846161
+        },
+        {
+            "name": "\u062f\u06cc\u0646\u06cc \u062f\u0627\u0646\u06cc\u0627\u0644.pdf",
+            "path": "\u062f\u06cc\u0646\u06cc \u062f\u0627\u0646\u06cc\u0627\u0644.pdf",
+            "extension": ".pdf",
+            "size": 1402898,
+            "modified": 1790429593.9644687
+        },
+        {
+            "name": "\u0631\u0646\u06af-\u0622\u0645\u06cc\u0632\u06cc-\u06a9\u0648\u062f\u06a9\u0627\u0646-11.jpg",
+            "path": "\u0631\u0646\u06af-\u0622\u0645\u06cc\u0632\u06cc-\u06a9\u0648\u062f\u06a9\u0627\u0646-11.jpg",
+            "extension": ".jpg",
+            "size": 103494,
+            "modified": 1792688682.0719206
+        },
+        {
+            "name": "\u0633\u0648\u0627\u0644\u0627\u062a \u0633\u0648\u0627\u062f \u0631\u0633\u0627\u0646\u0647 .pdf",
+            "path": "\u0633\u0648\u0627\u0644\u0627\u062a \u0633\u0648\u0627\u062f \u0631\u0633\u0627\u0646\u0647 .pdf",
+            "extension": ".pdf",
+            "size": 21858821,
+            "modified": 1793645634.476984
+        },
+        {
+            "name": "\u0633\u0648\u0627\u0644\u0627\u062a \u067e\u0648\u062f\u0645\u0627\u0646 \u062f\u0648 \u06a9\u0627\u0631\u0628\u0631\u062f \u0641\u0646\u0627\u0648\u0631\u06cc \u0646\u0648\u06cc\u0646.pdf",
+            "path": "\u0633\u0648\u0627\u0644\u0627\u062a \u067e\u0648\u062f\u0645\u0627\u0646 \u062f\u0648 \u06a9\u0627\u0631\u0628\u0631\u062f \u0641\u0646\u0627\u0648\u0631\u06cc \u0646\u0648\u06cc\u0646.pdf",
+            "extension": ".pdf",
+            "size": 10852632,
+            "modified": 1795276176.830986
+        },
+        {
+            "name": "\u0645\u062a\u0646-\u06af\u0641\u062a\u0627\u0631\u06cc-\u0627\u0631\u0627\u0626\u0647.docx",
+            "path": "\u0645\u062a\u0646-\u06af\u0641\u062a\u0627\u0631\u06cc-\u0627\u0631\u0627\u0626\u0647.docx",
+            "extension": ".docx",
+            "size": 31158,
+            "modified": 1794066033.224488
+        },
+        {
+            "name": "\u0645\u062a\u0646\u06cc \u06a9\u0647 \u0628\u0631\u0627\u06cc \u067e\u0627\u0648\u0631 \u06af\u0627\u0631\u06af\u0627\u0647 \u0646\u0648\u0622\u0648\u0631\u06cc \u0628\u0627\u06cc\u062f \u0628\u06af\u0645.docx",
+            "path": "\u0645\u062a\u0646\u06cc \u06a9\u0647 \u0628\u0631\u0627\u06cc \u067e\u0627\u0648\u0631 \u06af\u0627\u0631\u06af\u0627\u0647 \u0646\u0648\u0622\u0648\u0631\u06cc \u0628\u0627\u06cc\u062f \u0628\u06af\u0645.docx",
+            "extension": ".docx",
+            "size": 50241,
+            "modified": 1794065876.6773627
+        },
+        {
+            "name": "\u0647\u0648\u0634 \u0645\u0635\u0646\u0648\u0639\u06cc \u062f\u0631 \u0628\u0631\u0646\u0627\u0645\u0647 \u0646\u0648\u06cc\u0633\u06cc.pptx",
+            "path": "\u0647\u0648\u0634 \u0645\u0635\u0646\u0648\u0639\u06cc \u062f\u0631 \u0628\u0631\u0646\u0627\u0645\u0647 \u0646\u0648\u06cc\u0633\u06cc.pptx",
+            "extension": ".pptx",
+            "size": 245894,
+            "modified": 1792140130.7545085
+        },
+        {
+            "name": "\u0648\u0627\u062d\u062f \u06cc\u0627\u062f\u06af\u06cc\u0631\u06cc \u0627\u0648\u0644 \u0637\u0631\u0627\u062d\u06cc \u0633\u0627\u06cc\u062a.pdf",
+            "path": "\u0648\u0627\u062d\u062f \u06cc\u0627\u062f\u06af\u06cc\u0631\u06cc \u0627\u0648\u0644 \u0637\u0631\u0627\u062d\u06cc \u0633\u0627\u06cc\u062a.pdf",
+            "extension": ".pdf",
+            "size": 13573640,
+            "modified": 1794420862.2098985
+        },
+        {
+            "name": "\u067e\u0648\u062f\u0645\u0627\u0646 \u062f\u0648 \u0641\u0646\u0627\u0648\u0631\u06cc \u0646\u0648 \u0627\u0648\u0631\u06cc .pdf",
+            "path": "\u067e\u0648\u062f\u0645\u0627\u0646 \u062f\u0648 \u0641\u0646\u0627\u0648\u0631\u06cc \u0646\u0648 \u0627\u0648\u0631\u06cc .pdf",
+            "extension": ".pdf",
+            "size": 7030839,
+            "modified": 1793645387.941367
+        },
+        {
+            "name": "\u06a9\u0627\u0631\u0628\u0631\u062f \u0641\u0646\u0627\u0648\u0631\u06cc \u0647\u0627\u06cc \u0646\u0648\u06cc\u0646 - \u06cc\u0627\u0632\u062f\u0647\u0645 1405 - 1406 (\u0631\u0633\u0627\u0646\u06cc\u06a9\u0627).pdf",
+            "path": "\u06a9\u0627\u0631\u0628\u0631\u062f \u0641\u0646\u0627\u0648\u0631\u06cc \u0647\u0627\u06cc \u0646\u0648\u06cc\u0646 - \u06cc\u0627\u0632\u062f\u0647\u0645 1405 - 1406 (\u0631\u0633\u0627\u0646\u06cc\u06a9\u0627).pdf",
+            "extension": ".pdf",
+            "size": 5784774,
+            "modified": 1794058664.6657033
+        },
+        {
+            "name": "\u06a9\u0627\u0631\u0628\u0631\u062f \u0641\u0646\u0627\u0648\u0631\u06cc \u0647\u0627\u06cc \u0646\u0648\u06cc\u0646 - \u06cc\u0627\u0632\u062f\u0647\u0645 1405 - 1406 (\u0631\u0633\u0627\u0646\u06cc\u06a9\u0627).pdf2.pdf",
+            "path": "\u06a9\u0627\u0631\u0628\u0631\u062f \u0641\u0646\u0627\u0648\u0631\u06cc \u0647\u0627\u06cc \u0646\u0648\u06cc\u0646 - \u06cc\u0627\u0632\u062f\u0647\u0645 1405 - 1406 (\u0631\u0633\u0627\u0646\u06cc\u06a9\u0627).pdf2.pdf",
+            "extension": ".pdf",
+            "size": 1065967,
+            "modified": 1794058746.510816
+        },
+        {
+            "name": "\u06a9\u0627\u0631\u06af\u0627\u0647 \u0646\u0648\u0622\u0648\u0631\u06cc \u0648 \u06a9\u0627\u0631\u0622\u0641\u0631\u06cc\u0646\u06cc - \u06cc\u0627\u0632\u062f\u0647\u0645 1405 - 1406 (\u0631\u0633\u0627\u0646\u06cc\u06a9\u0627).pdf",
+            "path": "\u06a9\u0627\u0631\u06af\u0627\u0647 \u0646\u0648\u0622\u0648\u0631\u06cc \u0648 \u06a9\u0627\u0631\u0622\u0641\u0631\u06cc\u0646\u06cc - \u06cc\u0627\u0632\u062f\u0647\u0645 1405 - 1406 (\u0631\u0633\u0627\u0646\u06cc\u06a9\u0627).pdf",
+            "extension": ".pdf",
+            "size": 1593302,
+            "modified": 1794062158.454592
+        },
+        {
+            "name": "\u06a9\u0627\u0631\u06af\u0627\u0647 \u0646\u0648\u0622\u0648\u0631\u06cc \u0648 \u06a9\u0627\u0631\u0622\u0641\u0631\u06cc\u0646\u06cc \u067e.\u062f\u0645\u0627\u0646 \u062f\u0648 \u0628\u062e\u0634 \u0627\u0648\u0644.pdf",
+            "path": "\u06a9\u0627\u0631\u06af\u0627\u0647 \u0646\u0648\u0622\u0648\u0631\u06cc \u0648 \u06a9\u0627\u0631\u0622\u0641\u0631\u06cc\u0646\u06cc \u067e.\u062f\u0645\u0627\u0646 \u062f\u0648 \u0628\u062e\u0634 \u0627\u0648\u0644.pdf",
+            "extension": ".pdf",
+            "size": 91763,
+            "modified": 1794062271.5653684
+        }
+    ]
+}

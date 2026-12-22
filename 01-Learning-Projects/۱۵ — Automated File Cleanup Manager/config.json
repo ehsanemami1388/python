@@ -1,0 +1,11 @@
+{
+    "source_folder": "Downloads",
+    "destination_folder": "Organized",
+    "days_old": 30,
+    "dry_run": true,
+    "rules": {
+        "images": [".jpg", ".png", ".jpeg"],
+        "documents": [".pdf", ".docx", ".txt"],
+        "archives": [".zip", ".rar", ".7z"]
+    }
+}

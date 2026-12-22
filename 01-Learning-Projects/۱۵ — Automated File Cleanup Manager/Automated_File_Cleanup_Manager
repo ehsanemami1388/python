@@ -1,0 +1,144 @@
+import os 
+import shutil
+from pathlib import Path
+import datetime
+import json
+def handle_transfer_error(error, file_path):
+    error_info = {
+        "file": file_path,
+        "error_type": type(error).__name__,
+        "message": str(error)
+    }
+    return error_info
+    
+def load_config(config_path):
+    try:
+        with open(
+            config_path,
+            "r",
+            encoding="utf-8"
+        ) as file:
+            dic_config = json.load(file)
+            return dic_config
+    except json.JSONDecodeError as error:
+        print(error)
+        return False
+    except OSError as error:
+        print (error)
+        return False
+def validate_config(check_config):
+    if "source_folder" not in check_config:
+        return False
+    elif "destination_folder" not in check_config:
+            return False
+    elif "days_old" not in check_config:
+            return False
+    elif "dry_run" not in check_config:
+            return False
+    elif "rules" not in check_config:
+            return False
+    elif not isinstance(check_config["source_folder"],str):
+        return False
+    elif not os.path.exists(check_config["source_folder"]):
+        return False
+    elif not os.path.isdir(check_config["source_folder"]):
+        return False
+    elif not isinstance(check_config["destination_folder"],str):
+         return False
+    elif not os.path.exists(check_config["destination_folder"]):
+        return False
+    elif not os.path.isdir(check_config["destination_folder"]):
+            return False
+    elif type(check_config["days_old"]) is not int:
+        return False
+    elif check_config["days_old"] < 0 :
+        return False
+    elif type(check_config["dry_run"]) is not bool:
+        return False
+    elif not isinstance(check_config["rules"],dict) :
+        return False
+    for key,value in check_config["rules"].items():
+        for item in value:
+            if type(item) is not str:
+                return False
+            if not item.startswith("."):
+                return False
+            if type(item) is not str:
+                return False
+    else:
+        return True
+def handle_error(error):
+    print( f"Directory Access Error: {error}")
+    return error
+def scan_files(source_folder):
+    list_files=[]
+    for root,dirs,files in os.walk(source_folder,onerror=handle_error):
+          for file in files:
+            newpath= os.path.join(root,file)
+            list_files.append(newpath)
+    return list_files
+def check_file_age(list_files,days_old):
+    list_old_file = []
+    for item in list_files:
+        time = os.path.getmtime(item)
+        date = datetime.datetime.fromtimestamp(time)
+        now_date = datetime.datetime.now()
+        check = now_date - date
+        if check.days > days_old:
+            list_old_file.append(item)
+    return list_old_file
+def organize_file(old_files,rules,destination_folder,dry_run):
+    list_move_file=[]
+    none_file_list=[]
+    list_will_move_file=[]
+    for item in old_files:
+        passvand = Path(item)
+        for key,value in rules.items():
+            check = False
+            if passvand.suffix in value:
+                newpath = Path (destination_folder) /key
+                if not item.exists():
+                    if  newpath.exists():
+                        if dry_run== False:
+                            try:
+                                shutil.move(item,newpath)
+                            except (OSError, shutil.Error) as error:
+                                handle_transfer_error(error, item)
+                            check= True
+                            list_move_file.append(item)
+                        else:
+                            list_will_move_file.append(item)
+                    else:
+                        if dry_run == False:
+                            newpath.mkdir(parents = True)
+                            try:
+                                shutil.move(item,newpath)
+                            except (OSError, shutil.Error) as error:
+                                handle_transfer_error(error,item)
+                            check=True
+                            list_move_file.append(item)
+                        else :
+                        
+                            list_will_move_file.append(item)
+                break
+            if check == False:
+                none_file_list.append(item)
+        
+    return list_move_file
+
+                     
+                     
+                 
+                 
+        
+         
+  
+
+             
+        
+     
+     
+
+
+     
+    
